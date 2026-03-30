@@ -37,8 +37,6 @@ Generates a personal open-source manifesto
 Saves output to a .txt file
 🧑‍💻 How to Use
 1. Clone the Repository
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
 2. Make Scripts Executable
 chmod +x *.sh
 3. Run Scripts
